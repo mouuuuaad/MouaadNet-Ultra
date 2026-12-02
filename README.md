@@ -142,5 +142,5 @@ MIT License - see [LICENSE](LICENSE)
 ---
 
 <div align="center">
-Made with ❤️ by MOUAAD IDOUFKIR
+Made with ❤️ by MOUAAD
 </div>

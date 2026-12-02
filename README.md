@@ -133,7 +133,7 @@ python training/train_detection_v3.py --data /path/to/coco --epochs 50 --export
 
 ## 👤 Author
 
-**MOUAAD IDOUFKIR** - Lead Architect
+**MOUAAD Z4** - Lead Architect
 
 ## 📄 License
 
